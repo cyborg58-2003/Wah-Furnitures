@@ -1,73 +1,80 @@
-# Welcome to your Lovable project
+# Wah Furnitures
 
-## Project info
+A premium, modern furniture e-commerce platform designed to showcase elegance and comfort. This project delivers a high-quality user experience with a focus on aesthetic design, smooth interactions, and robust performance.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## 🚀 Overview
 
-## How can I edit this code?
+Wah Furnitures is built to provide a seamless browsing experience for luxury furniture. It combines a sophisticated UI with modern web technologies to ensure speed, accessibility, and responsiveness across all devices.
 
-There are several ways of editing your application.
+## ✨ Features
 
-**Use Lovable**
+- **Modern & Responsive Design:** Fully accessible and responsive UI built with [Tailwind CSS](https://tailwindcss.com/) and [shadcn/ui](https://ui.shadcn.com/).
+- **Smooth Animations:** Fluid transitions and interaction effects powered by [Framer Motion](https://www.framer.com/motion/).
+- **Efficient Data Handling:** Optimized data fetching and state management using [TanStack Query](https://tanstack.com/query/latest).
+- **Robust Forms:** Secure and validated user inputs with **React Hook Form** and **Zod**.
+- **Seamless Navigation:** Client-side routing with **React Router v6**.
+- **Interactive Components:** Rich interactive elements including carousels (**Embla Carousel**), dialogs, and toast notifications (**Sonner**).
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 🛠️ Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+This project is engineered using the following modern tools and libraries:
 
-**Use your preferred IDE**
+- **Core:** [React 18](https://react.dev/), [TypeScript](https://www.typescriptlang.org/), [Vite](https://vitejs.dev/)
+- **Styling:** Tailwind CSS, Class Variance Authority (CVA), clsx, tailwind-merge
+- **UI Components:** Radix UI Primitives (via Shadcn UI), Lucide React (Icons)
+- **Utilities:** date-fns, input-otp
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## ⚡ Getting Started
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Follow these steps to set up the project locally on your machine.
 
-Follow these steps:
+### Prerequisites
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Ensure you have the following installed:
+- [Node.js](https://nodejs.org/en/) (v16.x or higher)
+- [npm](https://www.npmjs.com/) (or yarn/bun/pnpm)
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Installation
 
-# Step 3: Install the necessary dependencies.
-npm i
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/your-username/wah-furnitures.git
+   cd wah-furnitures
+   ```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+   The application will be available at `http://localhost:8080` (or the port shown in your terminal).
+
+## 🧪 Running Tests
+
+This project is configured with **Vitest** for testing.
+
+```bash
+npm test
 ```
 
-**Edit a file directly in GitHub**
+## 🤝 Contributing
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-**Use GitHub Codespaces**
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 📄 License
 
-## What technologies are used for this project?
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Built with ❤️ by **Hamza Tariq**.
